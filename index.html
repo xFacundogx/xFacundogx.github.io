@@ -13,11 +13,11 @@
 <meta property="og:url" content="https://xfacundogx.github.io/">
 <meta property="og:title" content="Facundo Gatamora | AI Video Ads, UGC &amp; Thumbnails">
 <meta property="og:description" content="Scroll-stopping AI product ads, UGC-style videos and YouTube thumbnails, built for Reels, TikTok and Shorts.">
-<meta property="og:image" content="https://xfacundogx.github.io/assets/thumbs/tech-19-phone.jpg">
+<meta property="og:image" content="https://xfacundogx.github.io/assets/og-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Facundo Gatamora | AI Video Ads, UGC &amp; Thumbnails">
 <meta name="twitter:description" content="Scroll-stopping AI product ads, UGC-style videos and YouTube thumbnails.">
-<meta name="twitter:image" content="https://xfacundogx.github.io/assets/thumbs/tech-19-phone.jpg">
+<meta name="twitter:image" content="https://xfacundogx.github.io/assets/og-cover.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffb547'/%3E%3Cstop offset='.5' stop-color='%23ff3d7f'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M26 20v24l20-12z' fill='white'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Facundo Gatamora","url":"https://xfacundogx.github.io/","jobTitle":"AI Video Creator & Thumbnail Designer","address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"},"knowsAbout":["AI video ads","UGC video","YouTube thumbnails","AI product photography","Short-form video"],"sameAs":["https://www.linkedin.com/in/facundo-gatamora","https://github.com/xFacundogx"]}
@@ -349,6 +349,7 @@ section.block{padding:120px 0}
           <button class="on" data-f="all">All</button>
           <button data-f="product">Product ads</button>
           <button data-f="ugc">UGC</button>
+          <button data-f="subs">Subtitles EN/ES</button>
           <button data-f="animation">Animation</button>
           <button data-f="cinematic">Travel &amp; lifestyle</button>
         </div>
@@ -502,9 +503,15 @@ const REELS = [
     prompt:'Vertical 9:16 cinematic product commercial. A small amber glass serum bottle with a gold dropper cap and the minimal label "LUMÉA" stands on a wet black stone. A slow-motion splash of crystal-clear water bursts around it, droplets catching warm golden backlight. The camera slowly orbits the bottle in a smooth 180-degree arc, shallow depth of field, soft bokeh highlights. Luxury skincare advertising look.' },
   { id:'northbrew', cat:'product', label:'Product ad', title:'NORTHBREW Cold Brew', sub:'Satisfying pour, ASMR sound', src:'assets/reels/northbrew-coldbrew.mp4', poster:'assets/posters/northbrew-coldbrew.jpg', dur:'0:10',
     brief:'Food & beverage ad built around a satisfying slow-motion pour, made for sound-on feeds.', format:'9:16 · 10s · ASMR audio',
-    prompt:'Vertical 9:16 premium beverage commercial. Extreme close-up of dark cold brew coffee being poured in slow motion into a tall glass full of clear ice cubes, swirling with a stream of fresh cream that blooms into marbled patterns. Warm morning sunlight, wooden café counter, a matte black can labeled "NORTHBREW". Camera slowly pushes in.' },
-  { id:'ugc', cat:'ugc', label:'UGC-style', title:'Insulated Bottle Review', sub:'Creator-style testimonial', src:'assets/reels/ugc-bottle.mp4', poster:'assets/posters/ugc-bottle.jpg', dur:'0:10',
-    brief:'Authentic, handheld creator testimonial: the format that performs best in paid social right now.', format:'9:16 · 10s · spoken English',
+    prompt:'Vertical 9:16 photorealistic beverage commercial with natural ASMR sound. Physically logical action in two steps, one continuous shot: a barista pours dark cold brew from a glass carafe into a tall glass full of ice, sets the carafe down, then pours fresh cream from a separate small white jug; the cream sinks and blooms into marbled swirls. The coffee never changes color. Warm morning sunlight, wooden café counter, a matte black can labeled "NORTHBREW". Slow push-in, shallow depth of field.' },
+  { id:'martina', cat:'subs', label:'Subtitles ES → EN', title:'Café Owner Intro', sub:'Spanish voice, English captions', src:'assets/reels/martina-cafe-es-en.mp4', poster:'assets/posters/martina-cafe-es-en.jpg', dur:'0:10',
+    brief:'Local business intro in Spanish with burned-in English subtitles synced to the speech, so the same video reaches English-speaking customers.', format:'9:16 · 10s · spoken Spanish · EN captions',
+    prompt:'Vertical 9:16 photorealistic. A warm, smiling Argentinian woman in her 30s, owner of a small specialty coffee shop, stands behind the wooden counter with an espresso machine and a coffee roaster behind her, morning light. She talks to camera in Rioplatense Spanish: "Hola, soy Martina. En nuestro café tostamos el grano todas las mañanas. Vení a probarlo, te va a encantar." Captions: timed to the voice in post, original line on top, translation below.' },
+  { id:'coach', cat:'subs', label:'Subtitles EN → ES', title:'Fitness Coach Tip', sub:'English voice, Spanish captions', src:'assets/reels/coach-tip-en-es.mp4', poster:'assets/posters/coach-tip-en-es.jpg', dur:'0:10',
+    brief:'Short educational clip for a coach reaching Spanish-speaking audiences: English speech with Spanish subtitles synced phrase by phrase.', format:'9:16 · 10s · spoken English · ES captions',
+    prompt:'Vertical 9:16 photorealistic. A fit, friendly male personal trainer in a plain black t-shirt in a modern bright gym talks to camera: "One tip that changed everything for my clients: walk ten minutes after every meal. Try it this week." Captions: timed to the voice in post, original line on top, Spanish translation below.' },
+  { id:'ugc', cat:'ugc', label:'UGC + captions', title:'Insulated Bottle Review', sub:'Creator testimonial, word-by-word captions', src:'assets/reels/ugc-bottle-captions.mp4', poster:'assets/posters/ugc-bottle-captions.jpg', dur:'0:10',
+    brief:'Authentic, handheld creator testimonial with TikTok-style animated captions that highlight each word as it is spoken: the format that performs best in paid social right now.', format:'9:16 · 10s · spoken English · animated captions',
     prompt:'Vertical 9:16 authentic UGC-style selfie video, filmed handheld on a phone. A friendly woman in her mid-twenties in a bright, lived-in kitchen holds up a sage-green insulated water bottle and says: "Okay, this bottle kept my ice frozen for a full day in my car. I\'m obsessed." Natural window light, slight handheld shake, TikTok creator vibe.' },
   { id:'stride', cat:'product', label:'Product ad', title:'STRIDE Sneakers', sub:'High-energy sportswear launch', src:'assets/reels/stride-sneaker.mp4', poster:'assets/posters/stride-sneaker.jpg', dur:'0:10',
     brief:'Bold sneaker launch spot with fast camera moves and a paint-powder explosion, made to match the STRIDE still campaign.', format:'9:16 · 10s · bass-heavy beat',
