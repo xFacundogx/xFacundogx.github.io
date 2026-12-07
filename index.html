@@ -115,7 +115,8 @@ section.block{padding:120px 0}
 .filters button.on{background:var(--text);color:var(--bg);border-color:var(--text)}
 
 /* reels */
-.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;max-width:980px;margin:0 auto}
+@media (max-width:980px){.reels{grid-template-columns:repeat(2,1fr)}}
 .reel{position:relative;aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#111;cursor:pointer;border:1px solid var(--line);isolation:isolate;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s;outline:none}
 .reel:hover,.reel:focus-visible{transform:translateY(-8px);box-shadow:0 30px 60px -20px rgba(255,61,127,.45)}
 .reel:focus-visible{border-color:var(--hot)}
@@ -349,6 +350,7 @@ section.block{padding:120px 0}
           <button data-f="product">Product ads</button>
           <button data-f="ugc">UGC</button>
           <button data-f="animation">Animation</button>
+          <button data-f="cinematic">Travel &amp; lifestyle</button>
         </div>
       </div>
       <div class="reels" id="reelGrid"></div>
@@ -504,7 +506,15 @@ const REELS = [
   { id:'ugc', cat:'ugc', label:'UGC-style', title:'Insulated Bottle Review', sub:'Creator-style testimonial', src:'assets/reels/ugc-bottle.mp4', poster:'assets/posters/ugc-bottle.jpg', dur:'0:10',
     brief:'Authentic, handheld creator testimonial: the format that performs best in paid social right now.', format:'9:16 · 10s · spoken English',
     prompt:'Vertical 9:16 authentic UGC-style selfie video, filmed handheld on a phone. A friendly woman in her mid-twenties in a bright, lived-in kitchen holds up a sage-green insulated water bottle and says: "Okay, this bottle kept my ice frozen for a full day in my car. I\'m obsessed." Natural window light, slight handheld shake, TikTok creator vibe.' },
-  { id:'soon-anim', cat:'animation', soon:true, title:'3D mascot', sub:'App launch animation' },
+  { id:'stride', cat:'product', label:'Product ad', title:'STRIDE Sneakers', sub:'High-energy sportswear launch', src:'assets/reels/stride-sneaker.mp4', poster:'assets/posters/stride-sneaker.jpg', dur:'0:10',
+    brief:'Bold sneaker launch spot with fast camera moves and a paint-powder explosion, made to match the STRIDE still campaign.', format:'9:16 · 10s · bass-heavy beat',
+    prompt:'Vertical 9:16 dynamic sneaker commercial. A single white running sneaker with electric-blue accents and the word "STRIDE" on the heel floats and slowly rotates in a dark studio filled with drifting smoke and streaks of blue and magenta neon light. The camera does a fast push-in, then a smooth orbit around the shoe; a burst of blue and pink paint powder explodes behind it in slow motion.' },
+  { id:'mascot', cat:'animation', label:'3D animation', title:'App Mascot Launch', sub:'Playful 3D character spot', src:'assets/reels/robot-mascot.mp4', poster:'assets/posters/robot-mascot.jpg', dur:'0:10',
+    brief:'Friendly 3D mascot introducing an app: the kind of character spot that works for app stores, onboarding and social ads.', format:'9:16 · 10s · music + SFX',
+    prompt:'Vertical 9:16 3D animated short in a polished, high-end stylized animation look. A cute round little robot mascot with big expressive eyes and a glowing teal screen face pops up from behind a giant floating smartphone, waves happily at the camera, then points at the phone screen, which lights up with colorful app icons and a burst of confetti. Bright pastel colors, playful squash-and-stretch animation.' },
+  { id:'hotel', cat:'cinematic', label:'Travel & lifestyle', title:'Cliffside Boutique Hotel', sub:'Golden-hour drone flythrough', src:'assets/reels/boutique-hotel.mp4', poster:'assets/posters/boutique-hotel.jpg', dur:'0:10',
+    brief:'Hospitality and real-estate style flythrough: drone reveal at golden hour that sells the feeling of the place.', format:'9:16 · 10s · ambient + waves',
+    prompt:'Vertical 9:16 cinematic hospitality ad. Golden-hour drone shot slowly gliding over a white Mediterranean boutique hotel perched on a cliff, with an infinity pool overlooking a turquoise sea, then smoothly descending toward the pool terrace with loungers and soft linen umbrellas moving in the breeze. Warm sunset light, luxury travel advertising look.' },
 ];
 
 const grid = document.getElementById('reelGrid');
