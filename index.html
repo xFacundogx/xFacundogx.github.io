@@ -269,6 +269,20 @@ section.block{padding:120px 0}
   *{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
 }
+/* pricing, free test, before/after */
+.card .price{margin-top:1.3rem;padding-top:1rem;border-top:1px solid var(--line);display:flex;align-items:baseline;gap:.4rem;color:var(--muted);font-size:.85rem}
+.card .price .mono{font-size:.7rem;text-transform:uppercase;letter-spacing:.12em}
+.card .price b{font-family:'Space Grotesk',sans-serif;font-size:1.7rem;color:var(--text);letter-spacing:-.02em}
+.offer{margin-top:1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.6rem 2rem;border-radius:22px;border:1px dashed rgba(255,181,71,.45);background:linear-gradient(100deg,rgba(255,181,71,.08),rgba(255,61,127,.06))}
+.offer h3{font-family:'Space Grotesk',sans-serif;font-size:1.25rem;letter-spacing:-.02em;margin-bottom:.3rem}
+.offer p{color:var(--muted);font-size:.92rem;max-width:620px}
+.fine{margin-top:.9rem;font-size:.72rem;color:var(--faint)}
+.ba{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1.5rem;max-width:640px;margin:0 auto}
+.ba-side{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:9/16;background:var(--bg2)}
+.ba-side img,.ba-side video{width:100%;height:100%;object-fit:cover;display:block}
+.ba-side figcaption{position:absolute;left:.8rem;top:.8rem;font-size:.7rem;padding:.3rem .65rem;border-radius:999px;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);letter-spacing:.06em}
+.ba-arrow{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--grad);color:#fff;font-size:1.5rem;font-weight:700;box-shadow:0 10px 30px -8px rgba(255,61,127,.6)}
+@media (max-width:700px){.offer{flex-direction:column;align-items:flex-start;padding:1.4rem}.ba{gap:.6rem}.ba-arrow{width:34px;height:34px;font-size:1rem}}
 </style>
 </head>
 <body>
@@ -421,6 +435,29 @@ section.block{padding:120px 0}
     </div>
   </section>
 
+  <section class="block" id="proof" style="padding-top:40px">
+    <div class="wrap">
+      <div class="head rv">
+        <div>
+          <div class="kicker mono">Your photo → your ad</div>
+          <h2 class="h2 display">Your product stays<br>your product.</h2>
+        </div>
+        <p class="sub">Every video starts from your real product photo as the reference, so the label, shape and colors stay accurate. The creativity goes into the scene: light, water, petals, motion. Never into your product.</p>
+      </div>
+      <div class="ba rv">
+        <figure class="ba-side">
+          <img src="assets/stills/lumea-flatlay.jpg" alt="LUMÉA serum product image" loading="lazy">
+          <figcaption class="mono">01 · Product image</figcaption>
+        </figure>
+        <div class="ba-arrow" aria-hidden="true">→</div>
+        <figure class="ba-side">
+          <video src="assets/reels/lumea-serum.mp4" poster="assets/posters/lumea-serum.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Finished LUMÉA serum video ad"></video>
+          <figcaption class="mono">02 · Finished 9:16 ad</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <section class="block" id="services">
     <div class="wrap">
       <div class="head rv">
@@ -431,10 +468,19 @@ section.block{padding:120px 0}
         <p class="sub">Every delivery includes the edit, captions if you want them, and exports for each platform (9:16, 1:1, 16:9).</p>
       </div>
       <div class="cards">
-        <article class="card rv"><span class="em">🎬</span><h3>Product video ads</h3><p>Cinematic hero shots and UGC-style testimonials for your product: splashes, slow motion, real-looking creators.</p><ul><li>6–15s ad cuts</li><li>Hook-first structure</li><li>Logo and end card</li></ul></article>
-        <article class="card pop rv"><span class="pill mono">Most requested</span><span class="em">🤳</span><h3>Monthly ad pack</h3><p>A steady flow of fresh creatives so your ads never go stale. Mix product shots, UGC-style videos and stills.</p><ul><li>6 videos per month</li><li>Variants to A/B test hooks</li><li>Matching product images</li></ul></article>
-        <article class="card rv"><span class="em">🖼️</span><h3>Thumbnails &amp; images</h3><p>YouTube thumbnails, Shorts covers and product photography for creators, stores and apps.</p><ul><li>Thumbnail A/B versions</li><li>E-commerce product shots</li><li>Social and ad formats</li></ul></article>
+        <article class="card rv"><span class="em">🎬</span><h3>Product video ads</h3><p>Cinematic hero shots and UGC-style testimonials for your product: splashes, slow motion, real-looking creators.</p><ul><li>6–15s ad cuts</li><li>Hook-first structure</li><li>Logo and end card</li></ul><div class="price"><span class="mono">From</span> <b>$45</b> <span>/ video</span></div></article>
+        <article class="card pop rv"><span class="pill mono">Most requested</span><span class="em">🤳</span><h3>Monthly ad pack</h3><p>A steady flow of fresh creatives so your ads never go stale. Mix product shots, UGC-style videos and stills.</p><ul><li>6 videos per month</li><li>Variants to A/B test hooks</li><li>Matching product images</li></ul><div class="price"><span class="mono">From</span> <b>$220</b> <span>/ month</span></div></article>
+        <article class="card rv"><span class="em">🖼️</span><h3>Thumbnails &amp; images</h3><p>YouTube thumbnails, Shorts covers and product photography for creators, stores and apps.</p><ul><li>Thumbnail A/B versions</li><li>E-commerce product shots</li><li>Social and ad formats</li></ul><div class="price"><span class="mono">From</span> <b>$12</b> <span>/ thumbnail</span></div></article>
       </div>
+      <div class="offer rv">
+        <div>
+          <div class="kicker mono" style="margin-bottom:.4rem">Free test clip</div>
+          <h3>Not sure yet? Send one product photo.</h3>
+          <p>I'll turn it into a short 5-second test clip, free and with no commitment, so you can judge the quality with your own product before you pay anything.</p>
+        </div>
+        <a href="mailto:facundogatamora@gmail.com?subject=Free%20test%20clip" class="btn btn-hot"><svg class="icon"><use href="#i-mail"/></svg>Get my free test</a>
+      </div>
+      <p class="fine mono rv">Final price depends on length, number of variants and revisions. Quotes within 24h.</p>
     </div>
   </section>
 
@@ -474,7 +520,7 @@ section.block{padding:120px 0}
     <div class="wrap">
       <div class="kicker mono rv">Let's make something</div>
       <h2 class="h2 display rv">Your next ad could be <span class="grad">in this grid.</span></h2>
-      <p class="sub rv">Send me your product or channel and where you post. I'll reply with two concept ideas and a quote within 24 hours.</p>
+      <p class="sub rv">Send me your product or channel and where you post. I'll reply with two concept ideas and a quote within 24 hours, or ask for a free 5-second test clip with your own product.</p>
       <div class="cta rv">
         <a href="mailto:facundogatamora@gmail.com?subject=AI%20video%20project" class="btn btn-hot"><svg class="icon"><use href="#i-mail"/></svg>Email me</a>
         <a href="https://www.linkedin.com/in/facundo-gatamora" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
